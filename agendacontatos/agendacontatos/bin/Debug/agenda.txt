@@ -1,0 +1,10 @@
+Ana Paula Santos|Rua A, 101, Jardim Primavera, São Paulo, SP, 01001-001|(11) 98765-4321|ana.santos@email.com
+Bruno Costa Lima|Av. B, 202, Vila Nova, Rio de Janeiro, RJ, 20021-002|(21) 99887-6655|bruno.lima@email.com.br
+Carla Menezes|Rua C, 303, Bairro Alto, Belo Horizonte, MG, 30112-003|(31) 97654-3210|carla.m@email.com
+Daniel Fernandes|Travessa D, 404, Centro, Curitiba, PR, 80010-004|(41) 91234-5678|daniel.f@email.com
+Eduarda Rocha|Rua E, 505, Boa Viagem, Recife, PE, 51020-005|(81) 93456-7890|eduarda.r@email.com.br
+Felipe Almeida|Av. F, 606, Moinhos de Vento, Porto Alegre, RS, 90570-006|(51) 95678-9012|felipe.a@email.com
+Giovana Pereira|Rua G, 707, Lago Sul, Brasília, DF, 71600-007|(61) 97890-1234|giovana.p@email.com
+Henrique Souza|Estrada H, 808, Barra da Tijuca, Rio de Janeiro, RJ, 22631-456|(21) 99012-3456|henrique.s@email.com
+Isabela Teixeira|Rua I, 909, Cambuí, Campinas, SP, 13024-001|(19) 91234-5678|isabela.t@email.com
+Júlio César Vaz|Av. J, 100, Meireles, Fortaleza, CE, 60160-230|(85) 93456-7890|julio.vaz@email.com

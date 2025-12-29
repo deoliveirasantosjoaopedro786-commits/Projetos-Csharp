@@ -1,0 +1,8 @@
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\carros-11_11_25\carros-11_11_25\bin\Debug\carros-11_11_25.exe.config
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\carros-11_11_25\carros-11_11_25\bin\Debug\carros-11_11_25.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\carros-11_11_25\carros-11_11_25\bin\Debug\carros-11_11_25.pdb
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\carros-11_11_25\carros-11_11_25\obj\Debug\carros_11_11_25.MainForm.resources
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\carros-11_11_25\carros-11_11_25\obj\Debug\carros-11_11_25.csproj.GenerateResource.Cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\carros-11_11_25\carros-11_11_25\obj\Debug\carros-11_11_25.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\carros-11_11_25\carros-11_11_25\obj\Debug\carros-11_11_25.pdb
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\carros-11_11_25\carros-11_11_25\obj\Debug\carros-11_11_25.csprojResolveAssemblyReference.cache

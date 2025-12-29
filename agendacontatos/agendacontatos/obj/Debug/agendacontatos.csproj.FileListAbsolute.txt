@@ -1,0 +1,8 @@
+C:\Users\João Pedro\Documents\SharpDevelop Projects\agendacontatos\agendacontatos\obj\Debug\agendacontatos.csprojResolveAssemblyReference.cache
+C:\Users\João Pedro\Documents\SharpDevelop Projects\agendacontatos\agendacontatos\obj\Debug\agendacontatos.MainForm.resources
+C:\Users\João Pedro\Documents\SharpDevelop Projects\agendacontatos\agendacontatos\obj\Debug\agendacontatos.csproj.GenerateResource.Cache
+C:\Users\João Pedro\Documents\SharpDevelop Projects\agendacontatos\agendacontatos\bin\Debug\agendacontatos.exe.config
+C:\Users\João Pedro\Documents\SharpDevelop Projects\agendacontatos\agendacontatos\bin\Debug\agendacontatos.exe
+C:\Users\João Pedro\Documents\SharpDevelop Projects\agendacontatos\agendacontatos\bin\Debug\agendacontatos.pdb
+C:\Users\João Pedro\Documents\SharpDevelop Projects\agendacontatos\agendacontatos\obj\Debug\agendacontatos.exe
+C:\Users\João Pedro\Documents\SharpDevelop Projects\agendacontatos\agendacontatos\obj\Debug\agendacontatos.pdb

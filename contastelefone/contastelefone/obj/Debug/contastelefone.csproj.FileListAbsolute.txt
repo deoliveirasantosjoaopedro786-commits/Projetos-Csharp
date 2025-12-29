@@ -1,0 +1,8 @@
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\contastelefone\contastelefone\obj\Debug\contastelefone.csprojResolveAssemblyReference.cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\contastelefone\contastelefone\obj\Debug\contastelefone.MainForm.resources
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\contastelefone\contastelefone\obj\Debug\contastelefone.csproj.GenerateResource.Cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\contastelefone\contastelefone\bin\Debug\contastelefone.exe.config
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\contastelefone\contastelefone\bin\Debug\contastelefone.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\contastelefone\contastelefone\bin\Debug\contastelefone.pdb
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\contastelefone\contastelefone\obj\Debug\contastelefone.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\contastelefone\contastelefone\obj\Debug\contastelefone.pdb

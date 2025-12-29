@@ -1,0 +1,16 @@
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\obj\Debug\forca_new.csprojResolveAssemblyReference.cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\obj\Debug\forca_new.MainForm.resources
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\obj\Debug\forca_new.csproj.GenerateResource.Cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\bin\Debug\forca_new.exe.config
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\bin\Debug\forca_new.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\bin\Debug\forca_new.pdb
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\obj\Debug\forca_new.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\obj\Debug\forca_new.pdb
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\bin\Debug\forca_new.exe.config
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\bin\Debug\forca_new.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\bin\Debug\forca_new.pdb
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\obj\Debug\forca_new.csprojResolveAssemblyReference.cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\obj\Debug\forca_new.MainForm.resources
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\obj\Debug\forca_new.csproj.GenerateResource.Cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\obj\Debug\forca_new.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\forca_new\forca_new\obj\Debug\forca_new.pdb

@@ -1,0 +1,8 @@
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\geredorsenha\geredorsenha\bin\Debug\geredorsenha.exe.config
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\geredorsenha\geredorsenha\bin\Debug\geredorsenha.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\geredorsenha\geredorsenha\bin\Debug\geredorsenha.pdb
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\geredorsenha\geredorsenha\obj\Debug\geredorsenha.csprojResolveAssemblyReference.cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\geredorsenha\geredorsenha\obj\Debug\geredorsenha.MainForm.resources
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\geredorsenha\geredorsenha\obj\Debug\geredorsenha.csproj.GenerateResource.Cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\geredorsenha\geredorsenha\obj\Debug\geredorsenha.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\geredorsenha\geredorsenha\obj\Debug\geredorsenha.pdb
