@@ -1,0 +1,8 @@
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercicio_triangulo\exercicio_triangulo\obj\Debug\exercicio_triangulo.csprojResolveAssemblyReference.cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercicio_triangulo\exercicio_triangulo\obj\Debug\exercicio_triangulo.MainForm.resources
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercicio_triangulo\exercicio_triangulo\obj\Debug\exercicio_triangulo.csproj.GenerateResource.Cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercicio_triangulo\exercicio_triangulo\bin\Debug\exercicio_triangulo.exe.config
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercicio_triangulo\exercicio_triangulo\bin\Debug\exercicio_triangulo.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercicio_triangulo\exercicio_triangulo\bin\Debug\exercicio_triangulo.pdb
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercicio_triangulo\exercicio_triangulo\obj\Debug\exercicio_triangulo.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercicio_triangulo\exercicio_triangulo\obj\Debug\exercicio_triangulo.pdb

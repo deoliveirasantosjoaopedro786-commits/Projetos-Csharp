@@ -1,0 +1,8 @@
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exerciciorepeticao\bin\Debug\exerciciorepeticao.exe.config
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exerciciorepeticao\bin\Debug\exerciciorepeticao.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exerciciorepeticao\bin\Debug\exerciciorepeticao.pdb
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exerciciorepeticao\obj\Debug\exerciciorepeticao.csprojResolveAssemblyReference.cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exerciciorepeticao\obj\Debug\exerciciorepeticao.MainForm.resources
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exerciciorepeticao\obj\Debug\exerciciorepeticao.csproj.GenerateResource.Cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exerciciorepeticao\obj\Debug\exerciciorepeticao.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exerciciorepeticao\obj\Debug\exerciciorepeticao.pdb

@@ -1,0 +1,8 @@
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\gameblock\gameblock\obj\Debug\gameblock.csprojResolveAssemblyReference.cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\gameblock\gameblock\obj\Debug\gameblock.MainForm.resources
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\gameblock\gameblock\obj\Debug\gameblock.csproj.GenerateResource.Cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\gameblock\gameblock\bin\Debug\gameblock.exe.config
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\gameblock\gameblock\bin\Debug\gameblock.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\gameblock\gameblock\bin\Debug\gameblock.pdb
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\gameblock\gameblock\obj\Debug\gameblock.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\gameblock\gameblock\obj\Debug\gameblock.pdb

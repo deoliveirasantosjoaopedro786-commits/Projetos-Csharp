@@ -1,0 +1,8 @@
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\calculodesalario2.0\obj\Debug\calculodesalario2.0.csprojResolveAssemblyReference.cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\calculodesalario2.0\obj\Debug\calculodesalario2._.MainForm.resources
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\calculodesalario2.0\obj\Debug\calculodesalario2.0.csproj.GenerateResource.Cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\calculodesalario2.0\bin\Debug\calculodesalario2.0.exe.config
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\calculodesalario2.0\bin\Debug\calculodesalario2.0.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\calculodesalario2.0\bin\Debug\calculodesalario2.0.pdb
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\calculodesalario2.0\obj\Debug\calculodesalario2.0.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\calculodesalario2.0\obj\Debug\calculodesalario2.0.pdb

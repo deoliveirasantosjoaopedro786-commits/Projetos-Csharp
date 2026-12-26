@@ -1,0 +1,8 @@
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercio2ifelse\bin\Debug\exercio2ifelse.exe.config
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercio2ifelse\bin\Debug\exercio2ifelse.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercio2ifelse\bin\Debug\exercio2ifelse.pdb
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercio2ifelse\obj\Debug\exercio2ifelse.csprojResolveAssemblyReference.cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercio2ifelse\obj\Debug\exercio2ifelse.MainForm.resources
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercio2ifelse\obj\Debug\exercio2ifelse.csproj.GenerateResource.Cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercio2ifelse\obj\Debug\exercio2ifelse.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\exercio2ifelse\obj\Debug\exercio2ifelse.pdb

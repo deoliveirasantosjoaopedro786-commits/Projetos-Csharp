@@ -1,0 +1,8 @@
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\PetroOil_LTDA\bin\Debug\PetroOil_LTDA.exe.config
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\PetroOil_LTDA\bin\Debug\PetroOil_LTDA.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\PetroOil_LTDA\bin\Debug\PetroOil_LTDA.pdb
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\PetroOil_LTDA\obj\Debug\PetroOil_LTDA.csprojResolveAssemblyReference.cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\PetroOil_LTDA\obj\Debug\PetroOil_LTDA.MainForm.resources
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\PetroOil_LTDA\obj\Debug\PetroOil_LTDA.csproj.GenerateResource.Cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\PetroOil_LTDA\obj\Debug\PetroOil_LTDA.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\PetroOil_LTDA\obj\Debug\PetroOil_LTDA.pdb

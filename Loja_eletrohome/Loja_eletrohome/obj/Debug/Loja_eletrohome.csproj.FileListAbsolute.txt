@@ -1,0 +1,8 @@
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\Loja_eletrohome\Loja_eletrohome\obj\Debug\Loja_eletrohome.csprojResolveAssemblyReference.cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\Loja_eletrohome\Loja_eletrohome\obj\Debug\Loja_eletrohome.MainForm.resources
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\Loja_eletrohome\Loja_eletrohome\obj\Debug\Loja_eletrohome.csproj.GenerateResource.Cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\Loja_eletrohome\Loja_eletrohome\bin\Debug\Loja_eletrohome.exe.config
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\Loja_eletrohome\Loja_eletrohome\bin\Debug\Loja_eletrohome.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\Loja_eletrohome\Loja_eletrohome\bin\Debug\Loja_eletrohome.pdb
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\Loja_eletrohome\Loja_eletrohome\obj\Debug\Loja_eletrohome.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\Loja_eletrohome\Loja_eletrohome\obj\Debug\Loja_eletrohome.pdb

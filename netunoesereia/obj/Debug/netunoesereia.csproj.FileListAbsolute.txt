@@ -1,0 +1,8 @@
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netunoesereia\bin\Debug\netunoesereia.exe.config
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netunoesereia\bin\Debug\netunoesereia.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netunoesereia\bin\Debug\netunoesereia.pdb
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netunoesereia\obj\Debug\netunoesereia.csprojResolveAssemblyReference.cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netunoesereia\obj\Debug\netunoesereia.MainForm.resources
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netunoesereia\obj\Debug\netunoesereia.csproj.GenerateResource.Cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netunoesereia\obj\Debug\netunoesereia.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netunoesereia\obj\Debug\netunoesereia.pdb

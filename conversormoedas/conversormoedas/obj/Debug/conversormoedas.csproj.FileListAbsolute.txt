@@ -1,0 +1,8 @@
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\conversormoedas\conversormoedas\obj\Debug\conversormoedas.csprojResolveAssemblyReference.cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\conversormoedas\conversormoedas\obj\Debug\conversormoedas.MainForm.resources
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\conversormoedas\conversormoedas\obj\Debug\conversormoedas.csproj.GenerateResource.Cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\conversormoedas\conversormoedas\bin\Debug\conversormoedas.exe.config
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\conversormoedas\conversormoedas\bin\Debug\conversormoedas.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\conversormoedas\conversormoedas\bin\Debug\conversormoedas.pdb
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\conversormoedas\conversormoedas\obj\Debug\conversormoedas.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\conversormoedas\conversormoedas\obj\Debug\conversormoedas.pdb

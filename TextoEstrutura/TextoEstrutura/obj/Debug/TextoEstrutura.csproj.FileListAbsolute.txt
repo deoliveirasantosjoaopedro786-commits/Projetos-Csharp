@@ -1,0 +1,8 @@
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\TextoEstrutura\TextoEstrutura\obj\Debug\TextoEstrutura.csprojResolveAssemblyReference.cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\TextoEstrutura\TextoEstrutura\obj\Debug\TextoEstrutura.MainForm.resources
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\TextoEstrutura\TextoEstrutura\obj\Debug\TextoEstrutura.csproj.GenerateResource.Cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\TextoEstrutura\TextoEstrutura\bin\Debug\TextoEstrutura.exe.config
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\TextoEstrutura\TextoEstrutura\bin\Debug\TextoEstrutura.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\TextoEstrutura\TextoEstrutura\bin\Debug\TextoEstrutura.pdb
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\TextoEstrutura\TextoEstrutura\obj\Debug\TextoEstrutura.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\TextoEstrutura\TextoEstrutura\obj\Debug\TextoEstrutura.pdb

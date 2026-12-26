@@ -1,0 +1,8 @@
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\Brincacomigo\bin\Debug\Brincacomigo.exe.config
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\Brincacomigo\bin\Debug\Brincacomigo.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\Brincacomigo\bin\Debug\Brincacomigo.pdb
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\Brincacomigo\obj\Debug\Brincacomigo.csprojResolveAssemblyReference.cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\Brincacomigo\obj\Debug\Brincacomigo.MainForm.resources
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\Brincacomigo\obj\Debug\Brincacomigo.csproj.GenerateResource.Cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\Brincacomigo\obj\Debug\Brincacomigo.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\Brincacomigo\obj\Debug\Brincacomigo.pdb

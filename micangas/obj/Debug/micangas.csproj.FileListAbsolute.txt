@@ -1,0 +1,8 @@
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\micangas\bin\Debug\micangas.exe.config
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\micangas\bin\Debug\micangas.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\micangas\bin\Debug\micangas.pdb
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\micangas\obj\Debug\micangas.csprojResolveAssemblyReference.cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\micangas\obj\Debug\micangas.MainForm.resources
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\micangas\obj\Debug\micangas.csproj.GenerateResource.Cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\micangas\obj\Debug\micangas.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\micangas\obj\Debug\micangas.pdb

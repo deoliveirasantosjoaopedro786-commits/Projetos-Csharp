@@ -1,0 +1,8 @@
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\xuxa_era_uma_vez\bin\Debug\xuxa_era_uma_vez.exe.config
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\xuxa_era_uma_vez\bin\Debug\xuxa_era_uma_vez.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\xuxa_era_uma_vez\bin\Debug\xuxa_era_uma_vez.pdb
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\xuxa_era_uma_vez\obj\Debug\xuxa_era_uma_vez.csprojResolveAssemblyReference.cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\xuxa_era_uma_vez\obj\Debug\xuxa_era_uma_vez.MainForm.resources
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\xuxa_era_uma_vez\obj\Debug\xuxa_era_uma_vez.csproj.GenerateResource.Cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\xuxa_era_uma_vez\obj\Debug\xuxa_era_uma_vez.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\xuxa_era_uma_vez\obj\Debug\xuxa_era_uma_vez.pdb

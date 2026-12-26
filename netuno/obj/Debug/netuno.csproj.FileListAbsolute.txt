@@ -1,0 +1,8 @@
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netuno\obj\Debug\netuno.csprojResolveAssemblyReference.cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netuno\obj\Debug\netuno.MainForm.resources
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netuno\obj\Debug\netuno.csproj.GenerateResource.Cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netuno\bin\Debug\netuno.exe.config
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netuno\bin\Debug\netuno.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netuno\bin\Debug\netuno.pdb
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netuno\obj\Debug\netuno.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\netuno\obj\Debug\netuno.pdb

@@ -1,0 +1,8 @@
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\radar\obj\Debug\radar.csprojResolveAssemblyReference.cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\radar\obj\Debug\radar.MainForm.resources
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\radar\obj\Debug\radar.csproj.GenerateResource.Cache
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\radar\bin\Debug\radar.exe.config
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\radar\bin\Debug\radar.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\radar\bin\Debug\radar.pdb
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\radar\obj\Debug\radar.exe
+C:\Users\deoli\OneDrive\Documentos\SharpDevelop Projects\radar\obj\Debug\radar.pdb

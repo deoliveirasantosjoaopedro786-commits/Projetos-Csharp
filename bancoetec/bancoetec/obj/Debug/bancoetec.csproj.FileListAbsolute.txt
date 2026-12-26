@@ -1,0 +1,8 @@
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\bancoetec\bancoetec\obj\Debug\bancoetec.csprojResolveAssemblyReference.cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\bancoetec\bancoetec\obj\Debug\bancoetec.MainForm.resources
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\bancoetec\bancoetec\obj\Debug\bancoetec.csproj.GenerateResource.Cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\bancoetec\bancoetec\bin\Debug\bancoetec.exe.config
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\bancoetec\bancoetec\bin\Debug\bancoetec.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\bancoetec\bancoetec\bin\Debug\bancoetec.pdb
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\bancoetec\bancoetec\obj\Debug\bancoetec.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\bancoetec\bancoetec\obj\Debug\bancoetec.pdb

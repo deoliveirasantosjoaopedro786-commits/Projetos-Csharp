@@ -1,0 +1,8 @@
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\GerecaoLogin\GerecaoLogin\bin\Debug\GerecaoLogin.exe.config
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\GerecaoLogin\GerecaoLogin\bin\Debug\GerecaoLogin.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\GerecaoLogin\GerecaoLogin\bin\Debug\GerecaoLogin.pdb
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\GerecaoLogin\GerecaoLogin\obj\Debug\GerecaoLogin.csprojResolveAssemblyReference.cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\GerecaoLogin\GerecaoLogin\obj\Debug\GerecaoLogin.MainForm.resources
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\GerecaoLogin\GerecaoLogin\obj\Debug\GerecaoLogin.csproj.GenerateResource.Cache
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\GerecaoLogin\GerecaoLogin\obj\Debug\GerecaoLogin.exe
+C:\Users\João Pedro\OneDrive\Documentos\SharpDevelop Projects\GerecaoLogin\GerecaoLogin\obj\Debug\GerecaoLogin.pdb
